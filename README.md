@@ -7,7 +7,7 @@ Layanan Antrean Kampus adalah sistem digital berbasis web yang dirancang untuk m
 
 | Nama | NIM | GitHub | Peran |
 | :--- | :--- | :--- | :--- |
-| Fikri Ramadani | [240131029] | [@fikram0] (https://github.com/fikram0) | Ketua Tim / DevOps & Backend |
+| Fikri Ramadhani | [240131029] | [@fikram0] (https://github.com/fikram0) | Ketua Tim / DevOps & Backend |
 | M. Maulidia Ihsan | [240131071] | [@MaulidiaIhsan](https://github.com/maulidiaihsan) | Frontend Developer |
 | Ahdatun Fatimah | [240131002] | [@Ahdatun](https://github.com/ahdatun) | UI/UX & Dokumentasi |
 | Dewi | [240131020] | [@username4](https://github.com/username4) | Quality Assurance (QA) & Testing |
