@@ -16,7 +16,5 @@ Layanan Antrean Kampus adalah sistem digital berbasis web yang dirancang untuk m
 *Belum tersedia (aplikasi masih dalam tahap inisialisasi repositori dan perancangan struktur).*
 
 ## Aturan Kerja Tim
-1. *Dilarang push langsung ke branch `main`*: Semua perubahan wajib melalui *branch* fitur (`feature/nama-fitur`) dan *Pull Request* (PR).
-2. *Wajib Code Review*: Setiap PR harus diperiksa dan disetujui minimal oleh satu anggota tim lain sebelum di-merge.
-3. *Pesan Commit Jelas*: Gunakan format pesan commit yang deskriptif (contoh: `feat: tambah halaman login`, `docs: update readme`).
-4. *Sinkronisasi Rutin*: Selalu jalankan `git pull origin main` sebelum mulai mengerjakan tugas baru untuk menghindari konflik kode.
+
+Seluruh panduan alur kerja Git, penamaan branch, konvensi commit, dan aturan Pull Request diatur secara lengkap pada berkas [CONTRIBUTING.md](CONTRIBUTING.md).
